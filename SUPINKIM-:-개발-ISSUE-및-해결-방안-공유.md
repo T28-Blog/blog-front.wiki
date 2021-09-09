@@ -10,7 +10,9 @@
     2. 현재 firebase에서 호스팅 서비스를 받고 있지 않으며, firebase hosting 시 기본적으로 받는 도메인
        
        (\<App Name>-1e912.firebaseapp.com)이 기본적으로 할당 되어 있음. 이 도메인이 auth_domain으로 지정되어 있기 때문에 배포 시 회원 가입 불가.
+
   - firebase api 오류 공식 문서 : https://firebase.google.com/docs/auth/admin/errors
+ 
   - 해결 방안 : 
-    1. .env 내 auth_domain 값을 ec2 instance 주소로 변경 (http://13.124.113.101) : **실패**
+    1. .env 내 auth_domain 값을 AWS EC2 instance 주소로 변경 (http://13.124.113.101) : **실패**
     
