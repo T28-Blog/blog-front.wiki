@@ -15,4 +15,4 @@
  
   - 해결 방안 : 
     1. .env 내 auth_domain 값을 AWS EC2 instance 주소로 변경 (http://13.124.113.101) : **실패**
-    
+    2. firebase authentication > 승인된 도메인 > 도메인 추가 => 새 AWS EC2 주소 추가 : **성공**
